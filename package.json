@@ -1,0 +1,13 @@
+{
+  "name": "portafolio-rafael-calix",
+  "private": true,
+  "type": "module",
+  "description": "Portafolio profesional de Rafael Calix, en español e inglés.",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node build.mjs && node servir.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
